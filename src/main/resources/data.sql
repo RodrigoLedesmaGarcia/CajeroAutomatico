@@ -1,0 +1,10 @@
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 2, 1000);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 5, 500);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 10, 200);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 20, 100);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 30, 50);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Billete', 40, 20);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Moneda', 50, 10);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Moneda', 100, 5);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Moneda', 200, 2);
+INSERT INTO CAJERO (tipo, cantidad, denominacion) VALUES ('Moneda', 300, 1);
